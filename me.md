@@ -297,3 +297,150 @@ const abhay = {
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" />
 </p>
+
+==============================================================================================================================================================================
+<p align="center">
+  <img src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=700&lines=const+abhay+%3D+new+Developer();+%F0%9F%9A%80;Building+Full+Stack+%2B+Mobile+Apps+%F0%9F%93%B1;Learning+Advanced+React+%26+React+Native+%F0%9F%8C%B1;Open+to+Collaborate+%E2%9C%A8;Build.+Break.+Learn.+Grow.+%F0%9F%94%A5" />
+</p>
+
+<h1 align="center">Hi 👋, I'm Abhay Barman</h1>
+<h3 align="center">Full Stack Developer • ML Enthusiast • React Lover</h3>
+
+---
+
+## 🙋‍♂️ About Me
+
+```javascript
+const abhay = {
+  name: "Abhay Barman",
+  username: "@ABHAYBARMAN067",
+  location: "India 🇮🇳",
+  interests: [
+    "Full Stack Development",
+    "Mobile App Development",
+    "Machine Learning"
+  ],
+  learning: "Advanced React & React Native",
+  openTo: [
+    "Web Applications",
+    "Mobile Applications",
+    "REST APIs",
+    "AI Projects"
+  ],
+  funFact: "I mix creative UI designs with powerful backend logic ⚡",
+  contact: "abhaybarman067@gmail.com"
+};
+```
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,js,python,html,css,bootstrap,react,nodejs,express,mongodb,mysql,flask,aws,git,github,vscode,postman,linux,bash,figma&theme=dark" />
+</p>
+
+---
+
+## ⚡ Animation & UI Libraries
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" />
+  <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black" />
+  <img src="https://img.shields.io/badge/Lenis-Smooth_Scroll-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/React_Parallax_Tilt-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/TSParticles-1E90FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Lucide_React-F56565?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/React_Icons-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Nodemailer-0F9D58?style=for-the-badge&logo=gmail&logoColor=white" />
+</p>
+
+---
+
+## 🎯 Focus Areas
+
+| Area          | Focus                         |
+| ------------- | ----------------------------- |
+| 💻 Full Stack | MERN Stack Applications       |
+| 🌐 APIs       | REST API Development          |
+| 🎨 Frontend   | Responsive UI Design          |
+| ☁️ Cloud      | Deployment & Hosting          |
+| 📱 Mobile     | React Native Development      |
+| 🤖 AI/ML      | Machine Learning Fundamentals |
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+| Project                   | Tech Stack                       | Description                                             |
+| ------------------------- | -------------------------------- | ------------------------------------------------------- |
+| 🌿 Air Quality Predictor  | Python • Flask • ML              | Real-time air quality prediction using machine learning |
+| 🍲 Recipe Share Platform  | MongoDB • Express • React • Node | Share and discover amazing recipes                      |
+| 🧑‍💼 Personal Portfolio  | Next.js • GSAP • Framer Motion   | Modern portfolio with smooth animations                 |
+| 📱 Bus Ticket Booking App | React Native • Firebase          | Mobile-first booking experience                         |
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=ABHAYBARMAN067&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=ABHAYBARMAN067&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ABHAYBARMAN067&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ABHAYBARMAN067&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=6" />
+</p>
+
+---
+
+## 🐍 Contribution Graph
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
+</p>
+
+---
+
+## 📫 Connect With Me
+
+<p align="center">
+  <a href="mailto:abhaybarman067@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+
+  <a href="https://github.com/ABHAYBARMAN067">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## 💭 Quote
+
+<div align="center">
+
+### ✨ "Build things you love. Break things to learn. Fix things to grow."
+
+</div>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" />
+</p>
+
